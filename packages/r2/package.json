@@ -52,8 +52,8 @@
     "aws4fetch": "^1.0.20"
   },
   "devDependencies": {
-    "@types/node": "^26.6.4",
-    "tsup": "^8.0.0",
+    "@types/node": "^26.6.5",
+    "tsup": "^9.0.0",
     "typescript": "^7.0.2"
   },
   "peerDependencies": {},
