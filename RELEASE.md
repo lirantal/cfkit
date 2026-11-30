@@ -57,6 +57,11 @@ git push origin HEAD
 
 ## Automated release flow
 
+Changesets CLI v3 uses `changesets/action` v2 with the `version-script`,
+`publish-script`, `commit-message`, and `pr-title` inputs. Keep TypeScript on v6
+while the tsup declaration build requires the TypeScript compiler API; CI builds
+both packages before a release workflow change can merge.
+
 The [release workflow](.github/workflows/release.yml) runs on pushes to `main`.
 When pending changesets exist, Changesets creates or updates a release PR with
 version bumps and changelog entries. Review that PR and merge it when ready.
