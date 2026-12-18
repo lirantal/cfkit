@@ -20,10 +20,10 @@
     "@changesets/changelog-github": "^1.0.1",
     "@changesets/cli": "3.0.3",
     "markdownlint-cli": "0.50.0",
-    "prettier": "3.9.10",
+    "prettier": "3.10.1",
     "rimraf": "^6.1.4",
     "tsup": "^9.0.0",
-    "turbo": "2.11.10",
+    "turbo": "2.11.12",
     "typescript": "6.0.3"
   },
   "engines": {
