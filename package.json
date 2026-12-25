@@ -19,11 +19,11 @@
   "devDependencies": {
     "@changesets/changelog-github": "^1.0.1",
     "@changesets/cli": "3.0.3",
-    "markdownlint-cli": "0.50.0",
+    "markdownlint-cli": "0.50.1",
     "prettier": "3.10.1",
     "rimraf": "^6.1.4",
     "tsup": "^9.0.0",
-    "turbo": "2.11.12",
+    "turbo": "2.11.13",
     "typescript": "6.0.3"
   },
   "engines": {
