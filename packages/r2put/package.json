@@ -53,8 +53,8 @@
     "react": "^19.3.1"
   },
   "devDependencies": {
-    "@types/node": "^26.6.10",
-    "@types/react": "^19.3.2",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "tsup": "^9.0.0",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3"
